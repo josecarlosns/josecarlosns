@@ -21,9 +21,9 @@ Work! Some place where I can be part of a community of likeminded tech enthusias
 - Email: [jcnascimento1994@gmail.com](mailto:jcnascimento1994@gmail.com)
 - Linkedin: [https://www.linkedin.com/in/jose-c-n-silva/](https://www.linkedin.com/in/jose-c-n-silva/)
 
-### ⚡ Facts about me
+### :exclamation: Facts about me
 
-    TODO fun facts
+I do gaming and gym workouts as a hobby!
 
 ## 🛠️ Hard skills
 
