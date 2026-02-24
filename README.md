@@ -8,21 +8,18 @@ My name is José Silva, I'm a Fullstack Developer with experience on multiple pr
 
 I am currently working on... myself. Been suffering for years from health issues, but recovery is ongoing! I have a few ideas for personal projects to start and open-source projects I'm thinking to contribute.
 
-### :leafy_green: I’m currently learning …
+### :clipboard: I’m currently learning …
 
 I'm adjusting my knowledge to the current state of IT in general. Re-learning the basics after a long time out of work. JS/TS and related tools like Node, React, Prisma etc. Docker/Kubernetes, SQL databases like PostgreSQL, NoSQL with MongoDB, In-memory databses like Redis, AWS, I worked with these and many other technologies and now I'm relearning.
 
-### :telescope: I’m looking to collaborate on …
+### :mag: I’m looking for …
 
-Looking for an open source project to contribute on once I get going.
+Work! Some place where I can be part of a community of likeminded tech enthusiasts. Any tips from veteran programmers, welcome!
 
-### :thinking_face: I’m looking for help with …
+### :telephone: Contact me
 
-Finding work! Some place where I can belong as a programmer and a tech enthusiast.
-
-### 📫 How to reach me: your email / LinkedIn / …
-
-- Email: :happy:
+- Email: [jcnascimento1994@gmail.com](mailto:jcnascimento1994@gmail.com)
+- Linkedin: [https://www.linkedin.com/in/jose-c-n-silva/](https://www.linkedin.com/in/jose-c-n-silva/)
 
 ### ⚡ Facts about me
 
