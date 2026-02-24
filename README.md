@@ -46,22 +46,4 @@ I do gaming and gym workouts as a hobby!
     - Technologies: React, Node, SQL.
     - Link: asdf
 
-## 📈 GitHub Stats (optional)
-
-    <img src="https://github-readme-stats.vercel.app/api?username=yourname&amp;show_icons=true" alt="YourName’s GitHub stats">
-
-## 📫 Contact Info
-
-    Email: you@example.com
-    Twitter: @yourhandle
-    Website/Blog: https://yourdomain.com
-
-## ⚡ Fun / Extras
-
-### 🧠 I blog about …
-
-### 🎮 Gaming/🎨 hobbies
-
-### 🏃‍♂️ Marathons, 🧩 puzzles, …
-
 Last updated: 24/02/2026 09:37:35
