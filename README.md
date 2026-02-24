@@ -1,5 +1,7 @@
 # :wave: Hi, I’m José Silva
 
+![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=josecarlosns&show_icons=true&theme=dark)
+
 ## :question: About me
 
 My name is José Silva, I'm a Fullstack Developer with experience on multiple programming languages and tools, database management, CI/CD and agile development. I've always been keen on IT ever since I first touched a computer, and have been programming from a young age. I did many IT courses since then and worked on different places. I value teamwork, self-realization, healthy debates, exchanging ideas and complex projects with multiple layers of skill involved in its making. I am bilingual, fluent on both Brazilian Portuguese and English. I am always seeking to learn new things, acquire new skills and trying to be the best version of me I can be!
@@ -16,18 +18,9 @@ I'm adjusting my knowledge to the current state of IT in general. Re-learning th
 
 Work! Some place where I can be part of a community of likeminded tech enthusiasts. Any tips from veteran programmers, welcome!
 
-### :telephone: Contact me
+## :briefcase: Experiences
 
-- Email: [jcnascimento1994@gmail.com](mailto:jcnascimento1994@gmail.com)
-- Linkedin: [https://www.linkedin.com/in/jose-c-n-silva/](https://www.linkedin.com/in/jose-c-n-silva/)
-
-### :exclamation: Facts about me
-
-I do gaming and gym workouts as a hobby!
-
-## 🛠️ Hard skills
-
-### Languages
+### :code: Languages
 
     TODO Python, JavaScript, Go, …
 
@@ -38,6 +31,15 @@ I do gaming and gym workouts as a hobby!
 ### Tools
 
     TODO Git, Docker, VS Code, …
+
+### :telephone: Contact me
+
+- Email: [jcnascimento1994@gmail.com](mailto:jcnascimento1994@gmail.com)
+- Linkedin: [https://www.linkedin.com/in/jose-c-n-silva/](https://www.linkedin.com/in/jose-c-n-silva/)
+
+### :exclamation: Facts about me
+
+I do gaming and gym workouts as a hobby!
 
 ## 📂 Projects
 
